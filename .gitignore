@@ -1,0 +1,15 @@
+# 本地临时克隆的 nano-vllm（补丁验证用，不属于本仓库内容）
+_upstream/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv*/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Colab 运行时产物
+runtime/
+/content/
